@@ -4,6 +4,8 @@ A dark Obsidian theme of void-indigo, brass and gold, with fractal filigree and 
 
 > ARIS is an unofficial fan project. It is not affiliated with or endorsed by Free League Publishing. *Coriolis* and *The Third Horizon* are trademarks of their respective owners.
 
+![ARIS: Full background, Vivid colors](screenshots/cover.png)
+
 ## Features
 
 - **Palette:** deep indigo void, brass, amber and gold accents, warm parchment body text.
@@ -36,6 +38,14 @@ Install the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings
 | Fractal backdrop dimming | slider | 0.45 |
 
 Without Style Settings, ARIS uses the defaults.
+
+### Screenshots
+
+| Full + Vivid + Literata | Full + Vivid + Atkinson Hyperlegible |
+|---|---|
+| ![Full + Vivid](screenshots/full-vivid.png) | ![Full + Vivid + Hyperlegible](screenshots/full-vivid-hyperlegible.png) |
+| **Clean + Calm + Literata** | **Clean + Calm + Atkinson Hyperlegible** |
+| ![Clean + Calm](screenshots/clean-calm.png) | ![Clean + Calm + Hyperlegible](screenshots/clean-calm-hyperlegible.png) |
 
 Suggested combinations:
 - **Full + Vivid + Literata:** the complete look.
