@@ -67,5 +67,5 @@ Suggested combinations:
 
 ## Credits and License
 
-- Theme, fractal renders and Icon emblems by Jason. MIT License; see [LICENSE](LICENSE).
+- Theme, fractal renders and Icon emblems by Mufasa. MIT License; see [LICENSE](LICENSE).
 - Fonts are Cinzel, Literata, Atkinson Hyperlegible and Alegreya Sans, all under the SIL Open Font License 1.1; see [FONT-LICENSES.md](FONT-LICENSES.md).
